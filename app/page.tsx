@@ -1,6 +1,6 @@
 const projects = [
   { eyebrow: "Salesforce · Apex · LWC", title: "OOPS Data Masking", description: "A safety-first Salesforce application for configuring, previewing, and executing governed data-masking runs.", status: "Featured project" },
-  { eyebrow: "Salesforce · Architecture", title: "TrailForge", description: "A practical Salesforce project focused on turning complex requirements into a maintainable, secure solution.", status: "Case study coming soon" },
+  { eyebrow: "Salesforce · LWC · Learning", title: "TrailForge", description: "A Salesforce-based learning application that delivers an interactive quiz experience for focused certification practice.", status: "View project", href: "/work/trailforge" },
   { eyebrow: "Lightning Web Components", title: "Password Generator", description: "A configurable password generator with character rules, strength feedback, refresh, and one-click copy.", status: "Demo coming soon" },
   { eyebrow: "LWC · Data Experience", title: "Interactive Data Table", description: "A polished data-table experience designed to make Salesforce records easier to review and act upon.", status: "Demo coming soon" },
   { eyebrow: "JavaScript · Just for fun", title: "Space Invaders", description: "A browser-based arcade project—because even an architect should occasionally defend Earth from pixels.", status: "Demo coming soon" },
@@ -28,6 +28,7 @@ export default function Home() {
           <p className="hero-intro">I’m Robert Davis—a hands-on architect who connects people, process, data, security, and technology. I’ve spent more than 15 years helping teams move from “we need Salesforce to…” to a solution they can confidently run and evolve.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">Explore my work</a>
+            <a className="button button-secondary" href="/Robert-Davis-Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
             <a className="button button-secondary" href="https://github.com/robtdavis" target="_blank" rel="noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -51,7 +52,8 @@ export default function Home() {
           {projects.map((project, index) => (
             <article className={`project-card ${index === 0 ? "featured" : ""}`} key={project.title}>
               <div className="project-number">0{index + 1}</div><p className="project-eyebrow">{project.eyebrow}</p>
-              <h3>{project.title}</h3><p>{project.description}</p><span className="project-status">{project.status}</span>
+              <h3>{project.title}</h3><p>{project.description}</p>
+              {project.href ? <a className="project-status project-action" href={project.href}>{project.status} <span aria-hidden="true">→</span></a> : <span className="project-status">{project.status}</span>}
             </article>
           ))}
         </div>
@@ -72,4 +74,3 @@ export default function Home() {
     </main>
   );
 }
-
