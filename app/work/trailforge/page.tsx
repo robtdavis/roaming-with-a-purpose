@@ -86,6 +86,19 @@ export default function TrailForgePage() {
         <a className="button button-secondary" href="/">Return to portfolio</a>
       </section>
 
+      <section className="project-links" id="links">
+        <div>
+          <p className="kicker">Project links</p>
+          <h2>Explore TrailForge.</h2>
+          <p>Review the source code, try the live demonstration, or install TrailForge version 0.1.0-1 in a Salesforce sandbox.</p>
+        </div>
+        <div className="project-link-list">
+          <a href="https://github.com/robtdavis/trailforge-oss" target="_blank" rel="noreferrer"><span>View GitHub source code</span><strong>Repository ↗</strong></a>
+          <a href="https://hike2-3f-dev-ed.develop.my.site.com/s/" target="_blank" rel="noreferrer"><span>Open the demo site</span><strong>Live demo ↗</strong></a>
+          <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04tgK0000008cOHQAY" target="_blank" rel="noreferrer"><span>Install in a Salesforce sandbox</span><strong>Unlocked package ↗</strong></a>
+        </div>
+      </section>
+
       <footer><span>© {new Date().getFullYear()} Robert Davis</span><span>Salesforce architecture with purpose.</span></footer>
     </main>
   );
