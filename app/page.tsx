@@ -61,6 +61,17 @@ export default function Home() {
           </div>
           <a className="project-status project-link" href="/work/carrier-onboarding">Read case study <span aria-hidden="true">→</span></a>
         </article>
+        <article className="enterprise-card">
+          <div className="enterprise-card-copy">
+            <p className="project-eyebrow">Public Sector · Data Migration · SOAP Integration</p>
+            <h3>State Agency Financial Compliance</h3>
+            <p>
+              A state agency moved approximately 100,000 records from Microsoft Dynamics
+              to Salesforce and brought public reporting and filing fee updates in-house.
+            </p>
+          </div>
+          <a className="project-status project-link" href="/work/state-agency-financial-compliance">Read case study <span aria-hidden="true">→</span></a>
+        </article>
       </section>
 
       <section className="project-section" id="work" aria-labelledby="apps-title">
