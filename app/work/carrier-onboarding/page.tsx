@@ -144,6 +144,21 @@ export default function CarrierOnboardingPage() {
         </div>
       </aside>
 
+      <section className="case-section" aria-labelledby="carrier-architecture-decision">
+        <div className="case-section-heading carrier-case-copy">
+          <h2 id="carrier-architecture-decision">Architecture decision</h2>
+          <p>
+            I led the design of the Experience Cloud portal for carrier onboarding.
+            We needed carriers to submit and update their own information while
+            keeping internal compliance reviews private. I worked with the onboarding
+            and compliance teams to decide what carriers could see, what they could
+            change, and which steps required staff approval. We designed the portal
+            so carriers could correct their submissions directly while staff retained
+            control of the approval process in Salesforce.
+          </p>
+        </div>
+      </section>
+
       <section className="case-section" aria-labelledby="outcome">
         <div className="case-section-heading carrier-case-copy">
           <h2 id="outcome">What changed after launch</h2>
