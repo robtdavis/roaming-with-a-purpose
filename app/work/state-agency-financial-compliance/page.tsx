@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "State Agency Financial Compliance | Robert Davis",
+  title: "Microsoft Dynamics to Salesforce Migration | Robert Davis",
   description:
     "How a state agency moved a decade of financial compliance history from Microsoft Dynamics to Salesforce and brought routine updates in-house.",
 };
