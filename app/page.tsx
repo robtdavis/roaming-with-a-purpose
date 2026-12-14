@@ -1,3 +1,5 @@
+import CertificationSummary from "./certifications/certification-summary";
+
 const projects = [
   { eyebrow: "Salesforce · Apex · LWC · Unlocked Package", title: "Communication Center", description: "Keep users informed with scheduled announcements and a searchable FAQ. Administrators manage content directly in Salesforce records.", status: "Featured Project", href: "/work/communication-center" },
   { eyebrow: "Salesforce · Apex · LWC · Unlocked Package", title: "Org Monitoring", description: "Track organization limits, schedule historical snapshots, receive consolidated threshold alerts, and manage retention from one Salesforce application.", status: "View Project", href: "/work/org-monitoring" },
@@ -112,8 +114,13 @@ export default function Home() {
       </section>
 
       <section className="credentials-preview">
-        <div><p className="kicker">Salesforce credentials</p><h2>Architecture depth, backed by platform breadth.</h2><p>Eighteen Salesforce credentials spanning architecture, development, administration, data, AI, Experience Cloud, sales, service, marketing, UX, and business analysis.</p><a className="button button-primary" href="/certifications">View all certifications <span aria-hidden="true">→</span></a></div>
-        <dl><div><dt>17</dt><dd>Active credentials</dd></div><div><dt>1</dt><dd>Retired credential</dd></div><div><dt>2016</dt><dd>First Salesforce certification</dd></div></dl>
+        <div>
+          <p className="kicker">Professional certifications</p>
+          <h2>Architecture depth, backed by platform breadth.</h2>
+          <p>Salesforce architecture, development, and administration credentials, alongside Microsoft, CompTIA A+, and Professional Scrum Master I.</p>
+          <a className="button button-primary" href="/certifications">View all certifications <span aria-hidden="true">→</span></a>
+        </div>
+        <CertificationSummary />
       </section>
 
       <section className="contact" id="contact">
