@@ -34,7 +34,7 @@ export default function Home() {
           <p className="hero-intro">I’m Robert Davis—a hands-on architect who connects people, process, data, security, and technology. I’ve spent more than 15 years helping teams move from “we need Salesforce to…” to a solution they can confidently run and evolve.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#case-studies">Explore my work</a>
-            <a className="button button-secondary" href="/Robert-Davis-Resume.pdf?v=25b56314429a" download>Download résumé <span aria-hidden="true">↓</span></a>
+            <a className="button button-secondary" href="/Robert-Davis-Resume.pdf?v=e1875614d9b5" download>Download résumé <span aria-hidden="true">↓</span></a>
             <a className="button button-secondary" href="https://github.com/robtdavis" target="_blank" rel="noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
